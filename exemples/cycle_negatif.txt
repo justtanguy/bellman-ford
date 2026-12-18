@@ -1,0 +1,7 @@
+A	B	1
+B	C	-2
+C	D	-1
+D	B	1.5
+A	E	3
+D	F	2
+G	H	1

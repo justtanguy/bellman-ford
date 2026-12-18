@@ -1,0 +1,11 @@
+ALERTE : cycle de poids négatif détecté : D → B → C → D (poids total = -1.5)
+Les distances des nœuds atteignables depuis ce cycle ne sont pas définies (-∞).
+
+Plus courts chemins depuis le nœud A :
+Vers B : distance = -∞ (cycle négatif sur le chemin)
+Vers C : distance = -∞ (cycle négatif sur le chemin)
+Vers D : distance = -∞ (cycle négatif sur le chemin)
+Vers E : distance = 3, chemin : A → E
+Vers F : distance = -∞ (cycle négatif sur le chemin)
+Vers G : inatteignable
+Vers H : inatteignable

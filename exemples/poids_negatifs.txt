@@ -1,0 +1,11 @@
+# Poids négatifs mais aucun cycle négatif
+S A 6
+S B 7
+A B 8
+A C 5
+A D -4
+B C -3
+B D 9
+C A -2
+D S 2
+D C 7

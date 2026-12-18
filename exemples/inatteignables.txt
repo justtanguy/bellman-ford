@@ -1,0 +1,7 @@
+# Noeuds inatteignables, noeud isole et poids decimaux
+Paris Bruxelles 3.5
+Bruxelles Anvers 0.5
+Paris Lille 1.25
+Lille Bruxelles 1
+Liege Namur 2
+Isole

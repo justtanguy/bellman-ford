@@ -1,0 +1,4 @@
+Plus courts chemins depuis le nœud A :
+Vers B : distance = 4, chemin : A → B
+Vers C : distance = 1, chemin : A → B → C
+Vers D : distance = 4, chemin : A → B → C → D

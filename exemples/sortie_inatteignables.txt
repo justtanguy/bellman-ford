@@ -1,0 +1,7 @@
+Plus courts chemins depuis le nœud Paris :
+Vers Bruxelles : distance = 2.25, chemin : Paris → Lille → Bruxelles
+Vers Anvers : distance = 2.75, chemin : Paris → Lille → Bruxelles → Anvers
+Vers Lille : distance = 1.25, chemin : Paris → Lille
+Vers Liege : inatteignable
+Vers Namur : inatteignable
+Vers Isole : inatteignable
